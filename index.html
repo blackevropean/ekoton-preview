@@ -30,7 +30,7 @@
           </div>
         </details>
         <details class="nav-group"><summary>Сотрудникам</summary>
-          <div class="flyout"><a href="https://ekoton.ooo/reiting">Рейтинг бригад</a><a href="https://ekoton.ooo/raspisanie-poezdov">Расписание поездов</a></div>
+          <div class="flyout"><a href="https://ekoton.ooo/reiting">Рейтинг бригад</a></div>
         </details>
         <a href="#news">Новости</a><a href="#contacts">Контакты</a>
       </nav>
@@ -59,7 +59,7 @@
             <div class="route-links"><a href="https://ekoton.ooo/vakansii">Вакансии</a><a href="https://ekoton.ooo/anketa-kandidata">Анкета кандидата</a></div>
           </section>
           <section class="route" id="staff"><div><h2>Сотрудникам</h2></div>
-            <div class="route-links"><a href="https://ekoton.ooo/reiting">Рейтинг бригад</a><a href="https://ekoton.ooo/raspisanie-poezdov">Расписание поездов</a></div>
+            <div class="route-links"><a href="https://ekoton.ooo/reiting">Рейтинг бригад</a></div>
           </section>
         </div>
       </div>
@@ -142,7 +142,6 @@
     "Рейтинг бригад": "бригада результаты работа сотрудников",
     "Анкета кандидата": "анкета соискатель резюме трудоустройство отклик",
     "Вакансии": "вакансия работа трудоустройство профессии",
-    "Расписание поездов": "график поезд транспорт вахта",
     "Контакты": "адрес кадры отдел персонала телефон почта приемная",
     "Скважины и бригады": "компания в цифрах динамика график скважины ремонты показатели количество бригад",
     "Дополнительное образование": "обучение ОДПО",
@@ -154,7 +153,7 @@
     return {text, href:link.getAttribute("href"), index:normalize(text + " " + (keywords[text] || ""))};
   });
   entries.push({text:"Работа в ЭКОТОН",href:"#career",index:"работа в экотон карьера"}, {text:"Сотрудникам",href:"#staff",index:"сотрудникам раздел сотрудников"});
-  const popular = ["Вакансии","Анкета кандидата","Рейтинг бригад","Расписание поездов"];
+  const popular = ["Вакансии","Анкета кандидата","Рейтинг бригад"];
   function updateResults() {
     const terms = normalize(input.value).split(/\s+/).filter(Boolean);
     const list = entries.filter(entry => terms.length ? terms.every(term => entry.index.includes(term)) : popular.includes(entry.text));
