@@ -1,0 +1,90 @@
+/* Каждый следующий кадр проходит поверх предыдущего с обычной прокруткой. */
+.cover, .story-panel {
+  background: var(--ink);
+  color: var(--white);
+  overflow: clip;
+  align-items: end;
+}
+.cover .frame, .story-panel .frame {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.cover::before, .story-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.54), transparent 76%),
+    linear-gradient(0deg, rgba(0,0,0,.67), transparent 71%);
+}
+.cover-copy, .story-panel h2 { margin-inline: var(--gutter); }
+.cover-copy { padding-block: clamp(24px, 6svh, 80px); }
+.cover h1 { font-size: clamp(2.5rem, min(6.65vw, 11svh), 7.5rem); }
+.cover h1 br:last-of-type { display: none; }
+.cover .about-link { margin-top: clamp(16px, 3svh, 32px); }
+.cover img { object-position: 54% 36%; }
+.story { isolation: isolate; background: var(--ink); }
+.story-panel {
+  --panel-height: 88svh;
+  min-height: var(--panel-height);
+  padding-block: 9svh;
+}
+.story-panel h2 { font-size: clamp(2.5rem, min(6vw, 10.5svh), 7.5rem); }
+.story-panel .quantity { font-size: 2.45em; }
+.story-panel .prefix {
+  display: block;
+  font-size: .58em;
+  font-stretch: 100%;
+  margin-bottom: .28em;
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+.story-panel .unit { font-size: .82em; }
+.story-panel .rigs { object-position: 69% 63%; }
+.story-panel .office { object-position: 35% 52%; }
+.story-panel .mast { object-position: 78% 53%; }
+@media (max-aspect-ratio: 1/1) {
+  .cover h1 br:last-of-type { display: initial; }
+  .cover h1 { font-size: min(11.25vw, 8svh); }
+  .cover-copy { padding-block: clamp(24px, 5svh, 48px); }
+  .cover img { object-position: 55% 48%; }
+  .story-panel { --panel-height: 72svh; padding-block: 6svh; }
+  .story-panel h2 { font-size: min(10vw, 7.8svh); }
+  .story-panel .quantity { font-size: 2.55em; }
+  .story-panel .rigs { object-position: 68% 58%; }
+  .story-panel .office { object-position: 50% 50%; }
+  .story-panel .mast { object-position: 83% 50%; }
+  .story-panel::before, .cover::before {
+    background: linear-gradient(0deg, rgba(0,0,0,.82), rgba(0,0,0,.4) 39%, transparent 76%);
+  }
+}
+@media (orientation: landscape) and (max-height: 480px) {
+  .cover-copy { padding-block: 12px; }
+  .cover h1 { font-size: min(7vw, 10.5svh); }
+  .cover .about-link { margin-top: 12px; }
+  .story-panel { --panel-height: 100svh; padding-block: 32px; }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  .story-panel {
+    position: sticky;
+    top: 0;
+    transform-origin: 50% 0;
+    transform: scale(calc(1 - var(--covered, 0) * .045));
+  }
+  .story-panel::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: var(--ink);
+    opacity: calc(var(--covered, 0) * .76);
+  }
+  .cover img { transform: scale(calc(1 + .06 * var(--away, 0))); }
+  .story-panel h2 {
+    /* Подпись уходит вверх вместе с границей следующего кадра. */
+    transform: translateY(calc(-.94 * var(--panel-height) * var(--covered, 0)));
+  }
+}

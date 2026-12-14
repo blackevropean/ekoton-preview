@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191c1e">
+  <title>ЭКОТОН · Развороты</title>
+  <link rel="icon" href="assets/ekoton.png" type="image/png">
+  <link rel="preload" href="assets/fonts/Roboto-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="metrics.css?v=5">
+  <link rel="stylesheet" href="awards.css?v=5">
+  <link rel="stylesheet" href="layouts/common.css">
+  <link rel="stylesheet" href="layouts/spreads.css">
+  <script defer src="layouts/scroll.js"></script>
+  <script defer src="main.js?v=6"></script>
+  <script defer src="metrics.js?v=5"></script>
+  <script defer src="awards.js?v=5"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="masthead">
+    <div class="wrap head-inner">
+      <a href="#top" class="brand" aria-label="ЭКОТОН — на главную"><img src="assets/ekoton.png" width="600" height="165" alt="ЭКОТОН"></a>
+      <button class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav" type="button">Меню <span class="chevron" aria-hidden="true"></span></button>
+      <nav id="primary-nav" aria-label="Основное меню">
+        <details class="nav-group"><summary>О компании</summary>
+          <div class="flyout">
+            <a href="https://ekoton.ooo/o-kompanii">О компании ЭКОТОН</a><a href="https://ekoton.ooo/uslugi-okazyvaemye-ooo-ekoton">Услуги</a>
+            <a href="#metrics">Рост компании</a><a href="#awards">Награды</a>
+            <a href="https://ekoton.ooo/doska-pocheta">Доска почёта</a><a href="https://ekoton.ooo/sertifikaty-licenzii-i-nagrady">Документы</a>
+          </div>
+        </details>
+        <details class="nav-group"><summary>Работа в ЭКОТОН</summary>
+          <div class="flyout">
+            <a href="https://ekoton.ooo/karera-v-kompanii">Работа в компании</a><a href="https://ekoton.ooo/vakansii">Вакансии</a>
+            <a href="https://ekoton.ooo/anketa-kandidata">Анкета кандидата</a><a href="https://ekoton.ooo/molodye-specialisty">Молодые специалисты</a>
+            <a href="https://odpoekoton.ru/">Дополнительное образование</a>
+          </div>
+        </details>
+        <details class="nav-group"><summary>Сотрудникам</summary>
+          <div class="flyout"><a href="https://ekoton.ooo/reiting">Рейтинг бригад</a></div>
+        </details>
+        <a href="#news">Новости</a><a href="#contacts">Контакты</a>
+      </nav>
+      <button id="open-search" class="search-icon" aria-label="Поиск по разделам" aria-expanded="false" aria-controls="search-panel" type="button"><span class="magnifier" aria-hidden="true"></span></button>
+      <div id="search-panel" hidden>
+        <label for="site-search">Поиск по разделам</label>
+        <div class="search-bar"><input id="site-search" type="search" placeholder="Например, рейтинг бригад" autocomplete="off"><button type="button" class="close-search" aria-label="Закрыть поиск">×</button></div>
+        <p id="search-status" class="sr-only" aria-live="polite"></p>
+        <ul id="search-results"></ul>
+      </div>
+    </div>
+  </header>
+  <main id="content">
+    <div class="first-screen">
+      <section class="cover" aria-labelledby="hero-title">
+        <div class="frame">
+          <img class="winter-field" src="assets/winter-field.webp" srcset="assets/winter-field-small.webp 960w, assets/winter-field.webp 1920w" sizes="(max-width: 720px) 100vw, 65vw" fetchpriority="high" alt="Три подъёмные установки ЭКОТОН на заснеженной площадке у леса">
+        </div>
+        <div class="cover-copy">
+          <h1 id="hero-title">Крупная <br>нефтесервисная <br><em>компания</em></h1>
+          <a class="about-link" href="https://ekoton.ooo/o-kompanii">О компании</a>
+        </div>
+      </section>
+      <div class="routes">
+        <div class="wrap route-grid">
+          <section class="route" id="career"><div><h2>Работа в ЭКОТОН</h2></div>
+            <div class="route-links"><a href="https://ekoton.ooo/vakansii">Вакансии</a><a href="https://ekoton.ooo/anketa-kandidata">Анкета кандидата</a></div>
+          </section>
+          <section class="route" id="staff"><div><h2>Сотрудникам</h2></div>
+            <div class="route-links"><a href="https://ekoton.ooo/reiting">Рейтинг бригад</a></div>
+          </section>
+        </div>
+      </div>
+    </div>
+    <div class="story">
+      <section class="story-panel repair">
+        <div class="frame">
+          <img src="assets/well-repair.webp" srcset="assets/well-repair-small.webp 960w, assets/well-repair.webp 1920w" sizes="(max-width: 720px) 100vw, 54vw" loading="lazy" alt="Рабочая площадка подъёмной установки во время ремонта скважины">
+        </div>
+        <h2>Текущий и <br>капитальный <br><em>ремонт скважин</em></h2>
+      </section>
+      <section class="story-panel teams">
+        <div class="frame">
+          <img class="rigs" src="assets/rigs.webp" loading="lazy" alt="Ряд подъёмных установок на базе компании">
+        </div>
+        <h2><em class="quantity">270</em> <span class="unit">бригад</span></h2>
+      </section>
+      <section class="story-panel people">
+        <div class="frame">
+          <img class="office" src="assets/office.webp" loading="lazy" alt="Здание компании ЭКОТОН">
+        </div>
+        <h2><span class="prefix">Более</span> <em class="quantity">5&thinsp;700</em> <span class="unit">сотрудников</span></h2>
+      </section>
+      <section class="story-panel wells">
+        <div class="frame">
+          <img class="mast" src="assets/mast.webp" srcset="assets/mast-small.webp 960w, assets/mast.webp 1920w" sizes="(max-width: 720px) 100vw, 54vw" loading="lazy" alt="Мачта подъёмной установки на фоне облачного неба">
+        </div>
+        <h2><span class="prefix">Отремонтировано более</span> <em class="quantity">140&thinsp;000</em> <span class="unit">скважин</span></h2>
+      </section>
+    </div>
+    <section id="metrics" aria-label="Рост компании"></section>
+    <section id="news" class="news">
+      <div class="wrap">
+        <div class="section-top"><h2>Новости компании</h2><a class="text-link" href="https://ekoton.ooo/news">Все новости</a></div>
+        <div class="news-body">
+          <a class="news-card news-card--featured" href="https://ekoton.ooo/news/ekoton-luchshee-servisnoe-predpriyatie-tkrs-po-itogam-2025-goda"><span>Главная новость</span><h3>ЭКОТОН — лучшее сервисное предприятие ТКРС по итогам 2025 года</h3></a>
+          <figure class="news-photo"><img src="assets/fleet.webp" loading="lazy" width="1000" height="667" alt="Мобильные установки ЭКОТОН"></figure>
+          <div class="news-list">
+            <a class="news-card" href="https://ekoton.ooo/news/gosudarstvennye-nagrady-0"><span>События</span><h3>Государственные награды сотрудникам компании ЭКОТОН</h3></a>
+            <a class="news-card" href="https://ekoton.ooo/news/itogi-konkursa-luchshiy-po-professii-sredi-brigad-tkrs-ooo-ekoton-2026"><span>Конкурс</span><h3>«Лучший по профессии» среди бригад ТКРС. Итоги 2026 года</h3></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="awards" aria-label="Награды компании"></section>
+  </main>
+  <footer id="contacts">
+    <div class="wrap">
+      <div class="section-top"><h2>Контакты</h2><a class="text-link" href="https://ekoton.ooo/kontakty-ooo-ekoton">Все контакты</a></div>
+      <div class="contact-grid">
+        <div><h3>Приёмная</h3><a href="tel:+73463462544">+7 (3463) 46-25-44</a><a href="mailto:ekoton@ekoton.ooo">ekoton@ekoton.ooo</a></div>
+        <div><h3>Отдел по работе с персоналом</h3><a href="tel:+73463452778">+7 (3463) 45-27-78</a><a href="mailto:orp@ekoton.ooo">orp@ekoton.ooo</a></div>
+        <div><h3>Адрес</h3><p>ХМАО — Югра, г. Пыть-Ях,<br>промзона «Центральная»,<br>ул. Тепловский тракт, стр. 5/1</p></div>
+      </div>
+      <div class="footline"><span>ООО «ЭКОТОН»</span><span class="stripes" aria-hidden="true"></span></div>
+    </div>
+  </footer>
+  <a class="up" href="#top" aria-label="Наверх" hidden><span aria-hidden="true">↑</span></a>
+</body>
+</html>
